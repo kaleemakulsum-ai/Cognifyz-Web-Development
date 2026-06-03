@@ -1,0 +1,115 @@
+/* ===== GLOBAL ===== */
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+/* ===== HERO BANNER ===== */
+.hero-banner {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-banner h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.hero-banner p {
+  font-size: 1.1rem;
+  opacity: 0.85;
+  margin-top: 10px;
+}
+
+.badge-pill {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+  padding: 6px 18px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin-top: 20px;
+  letter-spacing: 1px;
+}
+
+/* ===== SECTION HEADINGS ===== */
+.section-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #2d2d2d;
+}
+
+.section-heading span {
+  color: #667eea;
+}
+
+/* ===== BULMA CARD TWEAKS ===== */
+.bulma-section {
+  background-color: #f5f5f5;
+}
+
+.custom-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== BOOTSTRAP GRID SECTION ===== */
+.bootstrap-section {
+  background-color: #ffffff;
+  padding: 60px 20px;
+}
+
+.grid-card {
+  padding: 2rem;
+  border-radius: 1rem;
+  height: 100%;
+  color: white;
+  text-align: center;
+}
+
+.grid-card .icon {
+  font-size: 2.5rem;
+}
+
+.grid-card h5 {
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.grid-card p {
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+/* ===== GRADIENT CLASSES ===== */
+.grad-1 { background: linear-gradient(135deg, #667eea, #764ba2); }
+.grad-2 { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.grad-3 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.grad-4 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+.grad-5 { background: linear-gradient(135deg, #fa709a, #fee140); }
+.grad-6 { background: linear-gradient(135deg, #a18cd1, #fbc2eb); }
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background: #2d2d2d;
+  color: #aaa;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 0.9rem;
+}
+
+.site-footer span {
+  color: #667eea;
+  font-weight: 600;
+}
